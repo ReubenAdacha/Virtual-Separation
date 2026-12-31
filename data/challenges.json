@@ -1,0 +1,245 @@
+[
+ {
+  "id": "clear-the-sand",
+  "module": "filtration",
+  "title": "Clear and quick",
+  "level": "Foundation",
+  "scenario": "A bucket of muddy water holds coarse sand grains (about 0.1 mm). The filtrate must be crystal clear, but you only have 15 minutes of lab time.",
+  "goal": "Collect at least 90 mL of clear filtrate in 15 minutes or less.",
+  "presets": {
+   "particle-size": 0.1,
+   "initial-mixture-volume": 100
+  },
+  "lock": [
+   "particle-size",
+   "initial-mixture-volume"
+  ],
+  "criteria": [
+   {
+    "metric": "retainedPct",
+    "op": ">=",
+    "value": 99,
+    "label": "Sand kept out of the filtrate (%)"
+   },
+   {
+    "metric": "filtrateMl",
+    "op": ">=",
+    "value": 90,
+    "label": "Filtrate collected (mL)"
+   },
+   {
+    "metric": "labMin",
+    "op": "<=",
+    "value": 15,
+    "label": "Lab time (min)"
+   }
+  ]
+ },
+ {
+  "id": "thick-liquid",
+  "module": "decantation",
+  "title": "The syrupy mixture",
+  "level": "Intermediate",
+  "scenario": "Sand has been stirred into 150 mL of 50% glycerol solution, which is far thicker than water. You must pour off the liquid without taking the sand with it.",
+  "goal": "Leave at least 98% of the sand behind and recover at least 80% of the liquid.",
+  "presets": {
+   "particle-diameter": 0.05,
+   "liquid": "gly50",
+   "mixture-volume": 150
+  },
+  "lock": [
+   "particle-diameter",
+   "liquid",
+   "mixture-volume",
+   "particle-density"
+  ],
+  "criteria": [
+   {
+    "metric": "efficiencyPct",
+    "op": ">=",
+    "value": 98,
+    "label": "Sand left behind (%)"
+   },
+   {
+    "metric": "liquidRecoveredPct",
+    "op": ">=",
+    "value": 80,
+    "label": "Liquid recovered (%)"
+   }
+  ]
+ },
+ {
+  "id": "salt-recovery",
+  "module": "evaporation",
+  "title": "Dry salt, no spitting",
+  "level": "Foundation",
+  "scenario": "A 40 mL sample of 20% saltwater must be turned into dry salt crystals. The dish must not spit, and the whole job should take no longer than 30 minutes.",
+  "goal": "Recover at least 95% of the salt with almost no loss.",
+  "presets": {
+   "initial-liquid-volume": 40,
+   "salt-concentration": 20
+  },
+  "lock": [
+   "initial-liquid-volume",
+   "salt-concentration"
+  ],
+  "criteria": [
+   {
+    "metric": "recoveryPct",
+    "op": ">=",
+    "value": 95,
+    "label": "Salt recovered (%)"
+   },
+   {
+    "metric": "spitG",
+    "op": "<=",
+    "value": 0.1,
+    "label": "Salt lost by spitting (g)"
+   },
+   {
+    "metric": "waterLeftG",
+    "op": "<=",
+    "value": 0.05,
+    "label": "Water left in the dish (g)"
+   },
+   {
+    "metric": "labMin",
+    "op": "<=",
+    "value": 30,
+    "label": "Lab time (min)"
+   }
+  ]
+ },
+ {
+  "id": "ethanol-boost",
+  "module": "distillation",
+  "title": "Boost the ethanol",
+  "level": "Advanced",
+  "scenario": "A 15% ethanol mixture needs concentrating. Collect a useful amount of distillate that is at least 50% ethanol, without letting flammable vapour escape.",
+  "goal": "At least 12 mL of distillate averaging 50% ethanol or more, with no vapour escaping.",
+  "presets": {
+   "initial-ethanol": 15
+  },
+  "lock": [
+   "initial-ethanol"
+  ],
+  "criteria": [
+   {
+    "metric": "distillatePct",
+    "op": ">=",
+    "value": 50,
+    "label": "Ethanol in the distillate (% v/v)"
+   },
+   {
+    "metric": "distillateMl",
+    "op": ">=",
+    "value": 12,
+    "label": "Distillate collected (mL)"
+   },
+   {
+    "metric": "escapedMol",
+    "op": "<=",
+    "value": 0.002,
+    "label": "Vapour escaped (mol)"
+   }
+  ]
+ },
+ {
+  "id": "pure-crystals",
+  "module": "crystallization",
+  "title": "Purify the crude acid",
+  "level": "Advanced",
+  "scenario": "3 g of crude benzoic acid contains sand and a soluble impurity. Choose a solvent and a method to obtain pure crystals.",
+  "goal": "Purity of at least 99.5% with at least 75% of the benzoic acid recovered.",
+  "presets": {
+   "sample-mass": 3
+  },
+  "lock": [
+   "sample-mass"
+  ],
+  "criteria": [
+   {
+    "metric": "purityPct",
+    "op": ">=",
+    "value": 99.5,
+    "label": "Product purity (%)"
+   },
+   {
+    "metric": "recoveryPct",
+    "op": ">=",
+    "value": 75,
+    "label": "Benzoic acid recovered (%)"
+   }
+  ]
+ },
+ {
+  "id": "caffeine-recovery",
+  "module": "extraction",
+  "title": "Recover the caffeine",
+  "level": "Intermediate",
+  "scenario": "100 mL of water contains 1 g of caffeine. You may use at most 60 mL of solvent in total. Choose the solvent and the method.",
+  "goal": "Extract at least 75% of the caffeine, using no more than 60 mL of solvent, with no stopper blow-outs.",
+  "presets": {},
+  "lock": [],
+  "criteria": [
+   {
+    "metric": "extractedPct",
+    "op": ">=",
+    "value": 75,
+    "label": "Caffeine extracted (%)"
+   },
+   {
+    "metric": "solventMl",
+    "op": "<=",
+    "value": 60,
+    "label": "Solvent used (mL)"
+   },
+   {
+    "metric": "pops",
+    "op": "<=",
+    "value": 0,
+    "label": "Stopper blow-outs"
+   }
+  ]
+ },
+ {
+  "id": "pellet-the-bacteria",
+  "module": "centrifugation",
+  "title": "Clear the culture",
+  "level": "Intermediate",
+  "scenario": "A bacterial culture (1 µm cells) must be cleared in the centrifuge. The rotor is rated to 10,000 rpm and you have at most 15 minutes. Plan the run.",
+  "goal": "Pellet at least 95% of the cells within 15 minutes, never above 10,000 rpm.",
+  "presets": {
+   "sample": "bacteria"
+  },
+  "lock": [
+   "sample"
+  ],
+  "criteria": [
+   {
+    "metric": "pelletedPct",
+    "op": ">=",
+    "value": 95,
+    "label": "Cells pelleted (%)"
+   },
+   {
+    "metric": "minutes",
+    "op": "<=",
+    "value": 15,
+    "label": "Spin time (min)"
+   },
+   {
+    "metric": "speed",
+    "op": "<=",
+    "value": 10000,
+    "label": "Speed (rpm)"
+   },
+   {
+    "metric": "interlockTries",
+    "op": "<=",
+    "value": 0,
+    "label": "Attempts to open the lid while spinning"
+   }
+  ]
+ }
+]

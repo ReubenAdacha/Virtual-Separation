@@ -1,0 +1,730 @@
+{
+ "filtration": {
+  "title": "Filtration",
+  "aim": "Separate sand from water.",
+  "intro": "Filtration separates an insoluble solid from a liquid by passing the mixture through a porous barrier.",
+  "theory": [
+   "Particles larger than the filter paper pores are retained as the residue. The liquid, and anything dissolved in it, passes through as the filtrate.",
+   "Separation depends on particle size compared with pore size, not on density. Sand is insoluble in water, so it is retained; dissolved substances would pass through with the water.",
+   "As residue builds up it forms a cake that slows the flow, and very fine particles can clog the pores."
+  ],
+  "objectives": [
+   "Name and use the apparatus for gravity filtration.",
+   "Explain filtrate, residue and pore size.",
+   "Predict how particle and pore size affect separation efficiency.",
+   "Recognise errors such as torn paper or paper above the funnel rim."
+  ],
+  "equipment": [
+   "filter-funnel",
+   "filter-paper",
+   "retort-stand",
+   "clamp",
+   "beaker",
+   "glass-rod"
+  ],
+  "safety": [
+   "Support the funnel so it cannot tip.",
+   "Wear eye protection.",
+   "Clean spills at once; wet floors are a slip hazard."
+  ],
+  "variables": [
+   {
+    "name": "Particle size",
+    "unit": "mm",
+    "min": 0.005,
+    "max": 2,
+    "default": 0.5,
+    "lock": true
+   },
+   {
+    "name": "Filter pore size",
+    "unit": "µm",
+    "min": 2.5,
+    "max": 25,
+    "default": 11,
+    "lock": true
+   },
+   {
+    "name": "Pouring rate",
+    "unit": "mL/s",
+    "min": 0.5,
+    "max": 20,
+    "default": 2,
+    "lock": false
+   },
+   {
+    "name": "Initial mixture volume",
+    "unit": "mL",
+    "min": 50,
+    "max": 250,
+    "default": 100,
+    "lock": true
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 60,
+    "default": 10,
+    "lock": false
+   },
+   {
+    "name": "Filter condition",
+    "options": [
+     {
+      "value": "intact",
+      "label": "Intact"
+     },
+     {
+      "value": "torn",
+      "label": "Torn"
+     }
+    ],
+    "default": "intact",
+    "lock": true
+   },
+   {
+    "name": "Paper fold",
+    "options": [
+     {
+      "value": "cone",
+      "label": "Folded into a cone"
+     },
+     {
+      "value": "flat",
+      "label": "Flat disc"
+     }
+    ],
+    "default": "cone",
+    "lock": true
+   },
+   {
+    "name": "Paper height",
+    "options": [
+     {
+      "value": "below",
+      "label": "Edge below funnel rim"
+     },
+     {
+      "value": "above",
+      "label": "Edge above funnel rim"
+     }
+    ],
+    "default": "below",
+    "lock": true
+   }
+  ],
+  "model": "Sand is poured as a well-mixed suspension (0.1 g/mL). Liquid drains through the paper at a rate that scales with pore size squared and with the liquid head, and slows as the residue cake builds. Particles are retained when larger than the pores; smaller ones are captured with a probability that rises as a cake forms. If the liquid level reaches the paper edge, unfiltered mixture runs over it.",
+  "limits": "The flow-rate scale is illustrative, not a measured Whatman value. Time runs in time-lapse (you choose the speed). Real suspensions settle while you pour and fine particles can pass deep into the paper. Paper absorbs about 1.5 mL of water, which the model subtracts from the filtrate.",
+  "procedure": [
+   "Identify the equipment you need.",
+   "Choose a filter paper and check that it is intact.",
+   "Fold the paper into a cone and seat it in the funnel, with its edge below the rim.",
+   "Support the funnel above the receiving beaker on the stand.",
+   "Prepare the sand–water mixture.",
+   "Pour slowly along the glass rod, keeping the liquid below the edge of the paper.",
+   "Observe the filtrate passing through and the sand staying behind.",
+   "Record the volume and appearance of the filtrate and describe the residue."
+  ]
+ },
+ "decantation": {
+  "title": "Decantation",
+  "aim": "Separate sand from water through sedimentation and decantation.",
+  "intro": "Decantation pours off the liquid above a settled solid, leaving the solid behind.",
+  "theory": [
+   "Particles denser than the liquid sink. The settled solid is the sediment and the clearer liquid above it is the supernatant.",
+   "For small spherical particles in a viscous liquid, Stokes’ law gives the settling velocity: v = 2(ρp − ρf)g r² / (9μ).",
+   "Stokes’ law holds only at low Reynolds number (below about 1). Coarse sand in water settles too fast for it to apply, so Ruby LabX switches to an intermediate-regime estimate for larger particles."
+  ],
+  "objectives": [
+   "Describe sedimentation and decantation.",
+   "Identify sediment and supernatant.",
+   "Predict how size, density and viscosity affect settling time.",
+   "Pour without resuspending the sediment."
+  ],
+  "equipment": [
+   "beaker",
+   "glass-rod"
+  ],
+  "safety": [
+   "Pour slowly over a tray or sink.",
+   "Wear eye protection."
+  ],
+  "variables": [
+   {
+    "name": "Particle diameter",
+    "unit": "mm",
+    "min": 0.005,
+    "max": 0.5,
+    "default": 0.05,
+    "lock": true
+   },
+   {
+    "name": "Particle density",
+    "unit": "kg/m³",
+    "min": 1200,
+    "max": 3000,
+    "default": 2650,
+    "lock": true
+   },
+   {
+    "name": "Liquid",
+    "options": [
+     {
+      "value": "water",
+      "label": "Water (0.89 mPa·s)"
+     },
+     {
+      "value": "gly50",
+      "label": "50% glycerol (6 mPa·s)"
+     },
+     {
+      "value": "gly80",
+      "label": "80% glycerol (62 mPa·s)"
+     },
+     {
+      "value": "gly100",
+      "label": "Glycerol (1410 mPa·s)"
+     }
+    ],
+    "default": "water",
+    "lock": true
+   },
+   {
+    "name": "Mixture volume",
+    "unit": "mL",
+    "min": 50,
+    "max": 200,
+    "default": 100,
+    "lock": true
+   },
+   {
+    "name": "Pouring angle",
+    "unit": "°",
+    "min": 10,
+    "max": 100,
+    "default": 40,
+    "lock": false
+   },
+   {
+    "name": "Pouring speed",
+    "unit": "mL/s",
+    "min": 1,
+    "max": 20,
+    "default": 4,
+    "lock": false
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 30,
+    "default": 1,
+    "lock": false
+   }
+  ],
+  "model": "Each grain-size class settles at its terminal velocity: Stokes’ law where the Reynolds number is below about 1, and a drag-corrected velocity above that. A clear zone grows downward from the surface; settled grains form the sediment. Pouring removes layers from the top. Pouring fast at a steep angle when little liquid is left stirs sediment into the stream. The settling time is however long you wait, and you can re-mix with the glass rod.",
+  "limits": "Settling is hindered by neighbouring grains (Richardson–Zaki factor, an approximation at higher Reynolds numbers). Grains are spheres. The resuspension rule is an illustrative threshold, not a measured law. Sediment volume is ignored when computing liquid depth. Viscosities and densities are approximate values near 20 °C.",
+  "procedure": [
+   "Prepare the sand–water mixture in the beaker.",
+   "Let the sand settle and watch the sediment form.",
+   "Identify the supernatant and wait until it is clear.",
+   "Tilt the beaker slowly over the receiving beaker.",
+   "Pour off the supernatant without disturbing the sediment.",
+   "Stop before the sediment moves and observe what remains."
+  ]
+ },
+ "evaporation": {
+  "title": "Evaporation",
+  "aim": "Recover salt from saltwater.",
+  "intro": "Evaporation removes a liquid solvent by heating, leaving the dissolved solid behind.",
+  "theory": [
+   "Heat supplies the energy to turn water into vapour. Evaporating water takes about 2,257 kJ per kg at 100 °C (latent heat of vaporisation).",
+   "As water leaves, the salt concentration rises. Sodium chloride solution saturates near 26 % by mass at room temperature, after which crystals appear.",
+   "Because dissolved salt raises the boiling point, a saturated brine boils near 108–109 °C, not 100 °C."
+  ],
+  "objectives": [
+   "Set up heating apparatus safely.",
+   "Explain how heat and surface area affect evaporation rate.",
+   "Describe concentration increasing to saturation.",
+   "Know when to stop heating to avoid spitting."
+  ],
+  "equipment": [
+   "evaporating-dish",
+   "tripod",
+   "wire-gauze",
+   "bunsen-burner",
+   "thermometer",
+   "measuring-cylinder"
+  ],
+  "safety": [
+   "Wear eye protection; hot salt can spit.",
+   "Stop heating when a little liquid remains and let residual heat dry the salt.",
+   "Treat hot apparatus as hot; allow it to cool."
+  ],
+  "variables": [
+   {
+    "name": "Heating intensity",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "default": 50,
+    "lock": false
+   },
+   {
+    "name": "Initial liquid volume",
+    "unit": "mL",
+    "min": 10,
+    "max": 50,
+    "default": 25,
+    "lock": true
+   },
+   {
+    "name": "Salt concentration",
+    "unit": "% w/w",
+    "min": 1,
+    "max": 26,
+    "default": 10,
+    "lock": true
+   },
+   {
+    "name": "Heating duration",
+    "unit": "min",
+    "min": 1,
+    "max": 30,
+    "default": 30,
+    "lock": true
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 60,
+    "default": 20,
+    "lock": false
+   }
+  ],
+  "model": "An energy balance heats the dish and brine. Once the brine boils, the heat left after losses evaporates water at 2.26 kJ per gram. The boiling point rises as the brine concentrates (about 109 °C when saturated), and salt crystallises once the solution passes its solubility. Heating duration is a burner timer that turns the flame off.",
+  "limits": "The burner power (400 W effective at 100%), the heat stored in the gauze and tripod, and the heat-loss coefficient are illustrative. Surface evaporation below boiling uses a simple mass-transfer coefficient. Spitting near dryness is a rate that grows with intensity, not individual droplets. Real dishes also vary in heat capacity.",
+  "procedure": [
+   "Identify the apparatus and arrange the tripod, gauze and burner.",
+   "Measure the saltwater in the cylinder and pour it into the dish.",
+   "Heat the dish and monitor the temperature.",
+   "Watch the volume fall and the brine become more concentrated.",
+   "Turn the heat down as the liquid runs low.",
+   "Let the salt dry, switch off, and record the residue."
+  ]
+ },
+ "distillation": {
+  "title": "Distillation",
+  "aim": "Separate an ethanol–water mixture by simple distillation.",
+  "intro": "Simple distillation separates liquids with different boiling points by heating, condensing and collecting the vapour.",
+  "theory": [
+   "Ethanol boils at 78.4 °C and water at 100 °C, so the vapour is richer in ethanol than the liquid it came from.",
+   "The first fraction is enriched, not pure. As ethanol leaves, the liquid becomes more water-rich and the boiling temperature rises.",
+   "Ethanol and water form an azeotrope near 95.6 % ethanol by mass, so simple distillation cannot go beyond that."
+  ],
+  "objectives": [
+   "Assemble the apparatus correctly.",
+   "Explain why the distillate is enriched but not pure.",
+   "Describe how heating rate and cooling affect condensation.",
+   "Follow flammable-liquid safety rules."
+  ],
+  "equipment": [
+   "distillation-flask",
+   "thermometer",
+   "hot-plate",
+   "condenser",
+   "receiving-flask",
+   "adapter",
+   "retort-stand",
+   "clamp"
+  ],
+  "safety": [
+   "Ethanol is highly flammable: no naked flame; use a hot plate or mantle.",
+   "Never heat a closed system.",
+   "Cooling water enters at the bottom and leaves at the top."
+  ],
+  "variables": [
+   {
+    "name": "Initial ethanol",
+    "unit": "% v/v",
+    "min": 5,
+    "max": 50,
+    "default": 20,
+    "lock": true
+   },
+   {
+    "name": "Heating rate",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "default": 0,
+    "lock": false
+   },
+   {
+    "name": "Cooling water flow",
+    "unit": "mL/s",
+    "min": 0,
+    "max": 10,
+    "default": 4,
+    "lock": false
+   },
+   {
+    "name": "Experiment duration",
+    "unit": "min",
+    "min": 5,
+    "max": 60,
+    "default": 60,
+    "lock": true
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 60,
+    "default": 15,
+    "lock": false
+   },
+   {
+    "name": "Thermometer position",
+    "options": [
+     {
+      "value": "correct",
+      "label": "Bulb level with the side arm"
+     },
+     {
+      "value": "high",
+      "label": "Bulb above the side arm"
+     },
+     {
+      "value": "liquid",
+      "label": "Bulb in the liquid"
+     }
+    ],
+    "default": "correct",
+    "lock": true
+   },
+   {
+    "name": "Condenser water direction",
+    "options": [
+     {
+      "value": "correct",
+      "label": "In at the bottom, out at the top"
+     },
+     {
+      "value": "wrong",
+      "label": "In at the top, out at the bottom"
+     }
+    ],
+    "default": "correct",
+    "lock": true
+   }
+  ],
+  "model": "The flask heats to the bubble point of the ethanol–water mixture, using Antoine vapour pressures and Van Laar activity coefficients. The vapour is richer in ethanol than the liquid, so the pot gets steadily more watery and its boiling point rises. The condenser removes heat at a rate set by the cooling-water flow (an effectiveness–NTU model). Vapour that is not condensed escapes. The thermometer reads according to where its bulb sits.",
+  "limits": "Simple distillation has one theoretical stage and cannot pass the ethanol–water azeotrope. The model puts it at about 91 mol% ethanol (96.5% by mass), a little above the real value of 89.4 mol% (95.6% by mass); elsewhere it matches textbook equilibrium data to within 0.012 in vapour fraction. Volumes are treated as additive (real mixing shrinks slightly). Heater power (200 W) and the condenser area are illustrative. Antoine and Van Laar constants are textbook values, flagged for verification in the reference data.",
+  "procedure": [
+   "Identify all the apparatus.",
+   "Assemble the flask, still head, thermometer, condenser and receiver.",
+   "Place the thermometer bulb level with the side arm.",
+   "Connect the cooling water (in at the bottom, out at the top) and start the flow.",
+   "Heat gradually.",
+   "Observe boiling, vapour, condensation and the first drops of distillate.",
+   "Monitor the temperature and the volume of distillate.",
+   "Stop before the flask runs dry."
+  ]
+ },
+ "crystallization": {
+  "title": "Crystallization and recrystallization",
+  "aim": "Purify benzoic acid from water.",
+  "intro": "Recrystallization purifies a solid by dissolving it in a hot solvent and letting crystals form as the solution cools.",
+  "theory": [
+   "Most solids are more soluble when hot. A saturated hot solution becomes supersaturated on cooling, then nucleation and crystal growth begin.",
+   "Slow cooling gives larger, purer crystals. Rapid cooling gives many small crystals that can trap impurities.",
+   "Insoluble impurities are removed by hot filtration. Soluble impurities remain in the cold solution (the mother liquor). Using too much solvent reduces the recovered yield."
+  ],
+  "objectives": [
+   "Choose a suitable solvent.",
+   "Calculate the minimum hot solvent needed.",
+   "Explain nucleation and growth.",
+   "Compare yield for different cooling rates and solvent volumes."
+  ],
+  "equipment": [
+   "beaker",
+   "hot-plate",
+   "glass-rod",
+   "filter-funnel",
+   "filter-paper",
+   "ice-bath",
+   "measuring-cylinder"
+  ],
+  "safety": [
+   "Handle hot solutions with tongs.",
+   "Use eye protection.",
+   "Do not seal a heated container."
+  ],
+  "variables": [
+   {
+    "name": "Solvent",
+    "options": [
+     {
+      "value": "water",
+      "label": "Water"
+     },
+     {
+      "value": "ethanol",
+      "label": "Ethanol"
+     },
+     {
+      "value": "hexane",
+      "label": "Hexane"
+     }
+    ],
+    "default": "water",
+    "lock": true
+   },
+   {
+    "name": "Sample mass",
+    "unit": "g",
+    "min": 0.5,
+    "max": 10,
+    "default": 2,
+    "lock": true
+   },
+   {
+    "name": "Initial solvent volume",
+    "unit": "mL",
+    "min": 20,
+    "max": 200,
+    "default": 60,
+    "lock": true
+   },
+   {
+    "name": "Heater temperature",
+    "unit": "°C",
+    "min": 20,
+    "max": 100,
+    "default": 95,
+    "lock": false
+   },
+   {
+    "name": "Cooling rate",
+    "unit": "°C/min",
+    "min": 0.5,
+    "max": 10,
+    "default": 2,
+    "lock": false
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 60,
+    "default": 30,
+    "lock": false
+   }
+  ],
+  "model": "The crude sample is 85% benzoic acid, 5% insoluble sand and 10% a very soluble impurity. Solubility comes from a data table that rises steeply with temperature. On cooling the solution becomes supersaturated; above a threshold new crystals nucleate and then grow. Cooling slowly keeps the supersaturation low, giving fewer, larger crystals. Small crystals carry more mother liquor on their surface, so they are less pure. Insoluble impurities leave by hot filtration; soluble impurities stay in the mother liquor.",
+  "limits": "Nucleation and growth constants are illustrative, not measured, so crystal sizes show trends rather than exact values. Benzoic acid solubility in water is tabulated; the ethanol and hexane curves are rough stand-ins for teaching, flagged unverified. Evaporation of solvent during heating is ignored.",
+  "procedure": [
+   "Identify the sample and choose a solvent.",
+   "Add the sample and a suitable amount of solvent.",
+   "Heat until the solid dissolves, adding more hot solvent only if needed.",
+   "Filter the hot solution to remove insoluble impurities.",
+   "Cool slowly, then in an ice bath.",
+   "Observe nucleation and crystal growth.",
+   "Collect the crystals and examine the product."
+  ]
+ },
+ "extraction": {
+  "title": "Liquid–liquid extraction",
+  "aim": "Extract caffeine from water into dichloromethane.",
+  "intro": "Liquid–liquid extraction moves a dissolved substance from one liquid into another immiscible liquid.",
+  "theory": [
+   "The solute distributes between the two liquids according to its partition coefficient K = concentration in organic phase ÷ concentration in water.",
+   "After n extractions with fresh solvent, the fraction left in water is (1 ÷ (1 + K·Vorg/Vaq))ⁿ. Several smaller extractions recover more than one large one using the same total solvent.",
+   "The denser liquid forms the lower layer. Dichloromethane (1.33 g/mL) sinks below water; diethyl ether (0.71 g/mL) floats on it."
+  ],
+  "objectives": [
+   "Choose a suitable immiscible solvent.",
+   "Identify upper and lower layers by density.",
+   "Calculate extraction efficiency.",
+   "Vent and drain a separatory funnel safely."
+  ],
+  "equipment": [
+   "separatory-funnel",
+   "stopper",
+   "retort-stand",
+   "clamp",
+   "beaker",
+   "measuring-cylinder"
+  ],
+  "safety": [
+   "Vent often: vapour pressure builds on shaking.",
+   "Work in a ventilated area with organic solvents.",
+   "Keep ether away from ignition sources."
+  ],
+  "variables": [
+   {
+    "name": "Solvent",
+    "options": [
+     {
+      "value": "dcm",
+      "label": "Dichloromethane"
+     },
+     {
+      "value": "etoac",
+      "label": "Ethyl acetate"
+     },
+     {
+      "value": "ether",
+      "label": "Diethyl ether"
+     },
+     {
+      "value": "hexane",
+      "label": "Hexane"
+     },
+     {
+      "value": "ethanol",
+      "label": "Ethanol"
+     }
+    ],
+    "default": "dcm",
+    "lock": true
+   },
+   {
+    "name": "Solvent volume per extraction",
+    "unit": "mL",
+    "min": 10,
+    "max": 100,
+    "default": 30,
+    "lock": false
+   },
+   {
+    "name": "Shaking intensity",
+    "unit": "",
+    "min": 1,
+    "max": 10,
+    "default": 5,
+    "lock": false
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 30,
+    "default": 5,
+    "lock": false
+   }
+  ],
+  "model": "The funnel holds 100 mL of water with 1.00 g of caffeine. The solvent you add forms a layer above or below the water according to its density. While you shake (with the stopper on), caffeine moves towards its equilibrium split, set by the partition coefficient K of the chosen solvent. Shaking also raises vapour pressure, which you must vent. Hard, long shaking makes an emulsion that takes much longer to settle. Draining before the layers separate, or leaving the stopcock open past the interface, mixes the layers.",
+  "limits": "Partition coefficients and vapour pressures are approximate teaching values, flagged unverified. Solvents are treated as completely immiscible with water except ethanol, which mixes completely (real ethyl acetate dissolves a little water). Mass transfer is a simple rate law, and emulsion formation depends in reality on many more factors. The pressure model is illustrative.",
+  "procedure": [
+   "Identify the two liquid phases and choose a solvent.",
+   "Pour the aqueous solution into the funnel with the stopcock closed.",
+   "Add the solvent and fit the stopper.",
+   "Shake gently and vent often.",
+   "Let the layers separate completely.",
+   "Identify the upper and lower layers.",
+   "Remove the stopper and drain the lower layer, closing the stopcock at the interface.",
+   "Collect the layers separately and repeat with fresh solvent if needed."
+  ]
+ },
+ "centrifugation": {
+  "title": "Centrifugation",
+  "aim": "Separate suspended particles from a liquid.",
+  "intro": "A centrifuge spins samples to make suspended particles sediment far faster than under gravity.",
+  "theory": [
+   "The relative centrifugal force is RCF = 1.118 × 10⁻⁵ × r × RPM², with r in centimetres. It is expressed as a multiple of g.",
+   "Higher RCF and longer time give a firmer pellet and a clearer supernatant.",
+   "Tubes must be balanced: an unbalanced rotor vibrates and can be dangerous. The lid stays locked until the rotor has stopped."
+  ],
+  "objectives": [
+   "Calculate RCF from RPM and radius.",
+   "Balance tubes in opposite positions.",
+   "Explain the lid interlock.",
+   "Compare pellet quality at different speeds."
+  ],
+  "equipment": [
+   "centrifuge",
+   "centrifuge-tube",
+   "balance",
+   "pipette"
+  ],
+  "safety": [
+   "Balance every pair of tubes within the rotor tolerance.",
+   "Never open the lid until the rotor stops.",
+   "Check tubes are rated for the speed."
+  ],
+  "variables": [
+   {
+    "name": "Sample",
+    "options": [
+     {
+      "value": "yeast",
+      "label": "Yeast cells (5 µm)"
+     },
+     {
+      "value": "bacteria",
+      "label": "Bacteria (1 µm)"
+     },
+     {
+      "value": "clay",
+      "label": "Fine clay (0.5 µm)"
+     },
+     {
+      "value": "silt",
+      "label": "Silt (20 µm)"
+     }
+    ],
+    "default": "yeast",
+    "lock": true
+   },
+   {
+    "name": "Speed",
+    "unit": "RPM",
+    "min": 500,
+    "max": 15000,
+    "default": 4000,
+    "lock": true
+   },
+   {
+    "name": "Duration",
+    "unit": "min",
+    "min": 1,
+    "max": 30,
+    "default": 5,
+    "lock": true
+   },
+   {
+    "name": "Rotor radius",
+    "unit": "cm",
+    "min": 5,
+    "max": 15,
+    "default": 8,
+    "lock": true
+   },
+   {
+    "name": "Simulation speed",
+    "unit": "×",
+    "min": 1,
+    "max": 30,
+    "default": 10,
+    "lock": false
+   }
+  ],
+  "model": "Each tube holds 5 g/L of particles in water. The rotor speeds up gradually, holds for your set time, then brakes; the lid stays locked until it has stopped. A particle moves outward at a speed set by the centrifugal field (Stokes’ law with g replaced by RCF × g), so its position grows exponentially with ∫ω² dt. A grain is pelleted once it reaches the tube bottom. The run will not start if the tubes are not balanced across the rotor.",
+  "limits": "Tubes are treated as a straight column in a swing-out rotor. Particles are spheres in dilute suspension (no hindered settling, no Brownian motion or diffusion, which matters for particles below about 1 µm). Densities and sizes are typical values, not measurements. Pellet packing is a simple function of RCF.",
+  "procedure": [
+   "Identify the equipment.",
+   "Prepare the sample tubes.",
+   "Balance the tubes on the balance, adjusting with the pipette.",
+   "Place them in opposite rotor positions.",
+   "Close the lid.",
+   "Set the speed and the time.",
+   "Start the centrifuge and observe the separation.",
+   "Wait for the rotor to stop completely.",
+   "Open the lid and examine the pellet and supernatant."
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+@media (max-width:60rem){
+.hero{grid-template-columns:1fr}
+.menu-toggle{display:grid;margin-left:auto}
+.nav{display:none;position:absolute;top:var(--header-h);left:0;right:0;flex-direction:column;align-items:stretch;background:var(--navy);padding:var(--s3) 1rem var(--s4);border-bottom:1px solid #1f2f4d;margin:0}
+.nav.is-open{display:flex}
+.nav a{padding:.85rem .75rem;border-bottom:0;border-left:3px solid transparent}
+.nav a[aria-current=page]{border-left-color:var(--ruby);background:rgba(255,255,255,.05)}
+.header-inner .theme-toggle{order:2}
+}
+@media (max-width:30rem){.page{padding-block:var(--s5) var(--s7);gap:var(--s6)}.btn-row .btn{flex:1 1 100%}}
