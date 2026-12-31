@@ -1,0 +1,227 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600" height="700"
+     viewBox="0 0 600 700">
+
+  <title>RubyCore - Ruby the Fox Scientist</title>
+
+  <defs>
+    <linearGradient id="rubyFur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF465B"/>
+      <stop offset="55%" stop-color="#D90032"/>
+      <stop offset="100%" stop-color="#8E0038"/>
+    </linearGradient>
+
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DDD9F2"/>
+    </linearGradient>
+
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A65BDA"/>
+      <stop offset="100%" stop-color="#582080"/>
+    </linearGradient>
+  </defs>
+
+  <!-- TAIL -->
+  <path d="M365 535
+           C440 520 510 580 490 635
+           C475 685 385 670 350 625
+           C320 595 310 565 365 535Z"
+        fill="url(#rubyFur)"
+        stroke="#790025" stroke-width="7"/>
+
+  <path d="M355 555
+           C400 540 455 570 455 610
+           C450 640 400 645 370 610
+           C350 590 335 570 355 555Z"
+        fill="#FFF0D9"/>
+
+  <!-- LEGS -->
+  <path d="M225 565 L215 650
+           Q210 670 240 675
+           L280 675 Q300 670 290 650
+           L290 570Z"
+        fill="#30223D" stroke="#21162D" stroke-width="6"/>
+
+  <path d="M310 565 L310 650
+           Q305 675 335 677
+           L380 677 Q400 670 385 650
+           L375 565Z"
+        fill="#30223D" stroke="#21162D" stroke-width="6"/>
+
+  <!-- FEET -->
+  <path d="M215 645 Q180 650 180 675
+           Q180 695 245 692 L280 685
+           Q295 675 280 655Z"
+        fill="#D90032" stroke="#790025" stroke-width="6"/>
+
+  <path d="M315 655 Q300 680 320 690
+           Q355 705 405 685
+           Q415 670 385 650Z"
+        fill="#D90032" stroke="#790025" stroke-width="6"/>
+
+  <!-- BODY / LAB COAT -->
+  <path d="M200 350
+           Q145 375 155 480
+           L170 625
+           Q230 645 285 620
+           L300 445
+           L315 620
+           Q375 645 435 620
+           L445 465
+           Q455 380 395 350Z"
+        fill="url(#coat)"
+        stroke="#51416A" stroke-width="7"
+        stroke-linejoin="round"/>
+
+  <!-- PURPLE SHIRT -->
+  <path d="M245 350 L300 395 L355 350
+           L375 490 L355 570
+           L245 570 L225 490Z"
+        fill="url(#purple)"/>
+
+  <!-- COAT LAPELS -->
+  <path d="M200 365 L265 390 L300 450
+           L255 425 L225 455Z"
+        fill="#FFFFFF" stroke="#8273A6" stroke-width="5"/>
+
+  <path d="M400 365 L335 390 L300 450
+           L345 425 L375 455Z"
+        fill="#FFFFFF" stroke="#8273A6" stroke-width="5"/>
+
+  <!-- COAT POCKETS -->
+  <path d="M180 510 L240 515 L235 565
+           Q205 580 180 555Z"
+        fill="#F4F1FC" stroke="#8273A6" stroke-width="4"/>
+
+  <path d="M365 515 L425 510 L425 555
+           Q395 580 370 565Z"
+        fill="#F4F1FC" stroke="#8273A6" stroke-width="4"/>
+
+  <!-- NECK -->
+  <path d="M265 305 L265 375
+           Q300 405 335 375 L335 305Z"
+        fill="url(#rubyFur)"/>
+
+  <!-- EARS -->
+  <path d="M155 195
+           Q105 80 100 35
+           Q190 45 245 150Z"
+        fill="url(#rubyFur)"
+        stroke="#790025" stroke-width="8"/>
+
+  <path d="M445 195
+           Q495 80 500 35
+           Q410 45 355 150Z"
+        fill="url(#rubyFur)"
+        stroke="#790025" stroke-width="8"/>
+
+  <!-- INNER EARS -->
+  <path d="M145 145 L120 65 Q175 85 200 160Z"
+        fill="#FFE2D5"/>
+
+  <path d="M455 145 L480 65 Q425 85 400 160Z"
+        fill="#FFE2D5"/>
+
+  <!-- HEAD -->
+  <path d="M115 205
+           Q110 110 300 100
+           Q490 110 485 205
+           Q490 335 410 390
+           Q355 425 300 420
+           Q245 425 190 390
+           Q110 335 115 205Z"
+        fill="url(#rubyFur)"
+        stroke="#790025" stroke-width="8"/>
+
+  <!-- CHEEKS / MUZZLE -->
+  <path d="M125 285
+           Q75 315 115 345
+           Q160 390 245 375
+           Q300 410 355 375
+           Q440 390 485 345
+           Q525 315 475 285
+           Q420 325 365 310
+           Q300 350 235 310
+           Q180 325 125 285Z"
+        fill="#FFF0D9"/>
+
+  <!-- EYES -->
+  <ellipse cx="225" cy="265" rx="37" ry="48"
+           fill="white"/>
+  <ellipse cx="375" cy="265" rx="37" ry="48"
+           fill="white"/>
+
+  <ellipse cx="230" cy="270" rx="22" ry="34"
+           fill="#702A91"/>
+  <ellipse cx="370" cy="270" rx="22" ry="34"
+           fill="#702A91"/>
+
+  <ellipse cx="237" cy="258" rx="9" ry="12"
+           fill="white"/>
+  <ellipse cx="377" cy="258" rx="9" ry="12"
+           fill="white"/>
+
+  <!-- GLASSES -->
+  <g fill="none" stroke="#292039" stroke-width="9">
+    <rect x="165" y="215" width="125" height="105" rx="30"/>
+    <rect x="310" y="215" width="125" height="105" rx="30"/>
+    <path d="M290 255 Q300 245 310 255"/>
+  </g>
+
+  <!-- EYEBROWS -->
+  <path d="M190 195 Q225 175 255 195"
+        fill="none" stroke="#790025"
+        stroke-width="9" stroke-linecap="round"/>
+
+  <path d="M345 195 Q375 175 410 195"
+        fill="none" stroke="#790025"
+        stroke-width="9" stroke-linecap="round"/>
+
+  <!-- NOSE -->
+  <path d="M285 320 Q300 305 315 320
+           Q300 340 285 320Z"
+        fill="#4A142F"/>
+
+  <!-- SMILE -->
+  <path d="M300 337
+           Q275 355 250 340
+           Q260 380 300 380
+           Q340 380 350 340
+           Q325 355 300 337Z"
+        fill="#8E174B"/>
+
+  <path d="M270 350 Q300 365 330 350"
+        fill="none" stroke="#FF9CA9"
+        stroke-width="5" stroke-linecap="round"/>
+
+  <!-- ARMS -->
+  <path d="M180 395
+           Q130 430 175 465
+           L235 490
+           Q260 480 245 455
+           L205 425Z"
+        fill="url(#coat)"
+        stroke="#51416A" stroke-width="7"/>
+
+  <path d="M420 395
+           Q470 430 425 465
+           L365 490
+           Q340 480 355 455
+           L395 425Z"
+        fill="url(#coat)"
+        stroke="#51416A" stroke-width="7"/>
+
+  <!-- HANDS -->
+  <path d="M230 465 Q260 445 280 470
+           Q290 490 265 505
+           L230 495Z"
+        fill="#E81943"/>
+
+  <path d="M370 465 Q340 445 320 470
+           Q310 490 335 505
+           L370 495Z"
+        fill="#E81943"/>
+
+</svg>
