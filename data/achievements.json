@@ -1,0 +1,37 @@
+[
+ {
+  "id": "first-experiment",
+  "name": "First Experiment",
+  "description": "Complete and assess your first experiment."
+ },
+ {
+  "id": "equipment-master",
+  "name": "Equipment Master",
+  "description": "Score 15/15 for equipment selection in three different experiments."
+ },
+ {
+  "id": "filtration-expert",
+  "name": "Filtration Expert",
+  "description": "Score 90 or more in the filtration experiment."
+ },
+ {
+  "id": "precision-scientist",
+  "name": "Precision Scientist",
+  "description": "Score full marks for results and observations."
+ },
+ {
+  "id": "safety-champion",
+  "name": "Laboratory Safety Champion",
+  "description": "Score 10/10 for laboratory safety in three experiments."
+ },
+ {
+  "id": "separation-specialist",
+  "name": "Separation Specialist",
+  "description": "Score 75 or more in four different techniques."
+ },
+ {
+  "id": "seven-techniques",
+  "name": "Seven Techniques Completed",
+  "description": "Complete all seven separation techniques with a passing score of 50 or more."
+ }
+]

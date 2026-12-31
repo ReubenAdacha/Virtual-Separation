@@ -1,0 +1,170 @@
+{
+ "note": "Approximate textbook-level values. Entries marked verified:false have not been checked against a primary source; see docs/DATA-VERIFICATION.md.",
+ "water": {
+  "density_kg_m3_25C": 997,
+  "specific_heat_J_gK": 4.18,
+  "latent_heat_vaporisation_kJ_kg_100C": 2257,
+  "viscosity_mPa_s_25C": 0.89,
+  "boiling_point_C": 100.0,
+  "verified": false
+ },
+ "sand_quartz": {
+  "density_kg_m3": 2650,
+  "verified": false
+ },
+ "glycerol": {
+  "viscosity_mPa_s_20C": 1412,
+  "verified": false
+ },
+ "filter_paper_pore_um": {
+  "whatman_grade_5": 2.5,
+  "whatman_grade_1": 11,
+  "whatman_grade_4": "20-25",
+  "verified": false
+ },
+ "sodium_chloride": {
+  "solubility_g_per_100g_water_20C": 35.9,
+  "saturation_mass_fraction": 0.264,
+  "saturated_brine_boiling_point_C": 108.7,
+  "verified": false
+ },
+ "ethanol_water": {
+  "ethanol_boiling_point_C": 78.37,
+  "ethanol_density_g_mL": 0.789,
+  "azeotrope_mass_fraction_ethanol": 0.956,
+  "azeotrope_boiling_point_C": 78.15,
+  "vle_model": "Van Laar activity coefficients with Antoine vapour pressures (js/utils/calculations.js)",
+  "verified": false,
+  "antoine_mmHg_C": {
+   "ethanol": [
+    8.20417,
+    1642.89,
+    230.3
+   ],
+   "water": [
+    8.07131,
+    1730.63,
+    233.426
+   ]
+  },
+  "van_laar_A12_A21": [
+   1.65,
+   0.93
+  ],
+  "model_check": "Checked against 14 recalled textbook isobaric points at 1 atm: max error 0.012 in vapour mole fraction and 0.4 C in temperature. The model's azeotrope falls at about 0.915 mol fraction (lit. 0.894): near the azeotrope the two curves almost touch, so its position is very sensitive. Verify against a primary source.",
+  "van_laar_note": "Published values near 1.68 and 0.92; re-fitted to 14 recalled textbook equilibrium points (worst error 0.012 in y, 0.4 C)."
+ },
+ "benzoic_acid_in_water_g_per_L": {
+  "0": 1.7,
+  "18": 2.7,
+  "25": 3.44,
+  "40": 5.51,
+  "75": 21.45,
+  "100": 56.31,
+  "verified": false
+ },
+ "extraction": {
+  "caffeine_dichloromethane_water_K": 4.6,
+  "densities_g_mL": {
+   "water": 1.0,
+   "dichloromethane": 1.33,
+   "ethyl_acetate": 0.902,
+   "diethyl_ether": 0.713,
+   "hexane": 0.655
+  },
+  "verified": false,
+  "solvents_illustrative": {
+   "dichloromethane": {
+    "density_g_mL": 1.33,
+    "K_caffeine": 4.6,
+    "vapour_pressure_kPa_20C": 47
+   },
+   "ethyl_acetate": {
+    "density_g_mL": 0.902,
+    "K_caffeine": 1.6,
+    "vapour_pressure_kPa_20C": 9.7
+   },
+   "diethyl_ether": {
+    "density_g_mL": 0.713,
+    "K_caffeine": 0.7,
+    "vapour_pressure_kPa_20C": 59
+   },
+   "hexane": {
+    "density_g_mL": 0.655,
+    "K_caffeine": 0.02,
+    "vapour_pressure_kPa_20C": 16
+   },
+   "ethanol": {
+    "density_g_mL": 0.789,
+    "miscible_with_water": true
+   },
+   "note": "K values for caffeine are illustrative; verify before publishing"
+  }
+ },
+ "centrifugation": {
+  "rcf_formula": "1.118e-5 * r_cm * rpm^2",
+  "verified": true
+ },
+ "liquids_near_20C": {
+  "water": {
+   "density_kg_m3": 998,
+   "viscosity_mPa_s": 0.89
+  },
+  "glycerol_50pct": {
+   "density_kg_m3": 1126,
+   "viscosity_mPa_s": 6.0
+  },
+  "glycerol_80pct": {
+   "density_kg_m3": 1209,
+   "viscosity_mPa_s": 62
+  },
+  "glycerol_100pct": {
+   "density_kg_m3": 1261,
+   "viscosity_mPa_s": 1410
+  },
+  "verified": false
+ },
+ "evaporation_model": {
+  "burner_effective_power_W_at_100pct": 400,
+  "dish_heat_capacity_J_per_K": 25,
+  "heat_loss_W_per_K": 0.5,
+  "salt_specific_heat_J_gK": 0.86,
+  "nacl_solubility_g_per_100g": "35.7 + 0.034*T",
+  "note": "illustrative scale values; verify before publishing",
+  "verified": false,
+  "surface_mass_transfer_g_per_s_per_Pa": 2e-07
+ },
+ "crystallization_model": {
+  "sample_composition": "85% benzoic acid, 5% insoluble sand, 10% soluble impurity (assumed)",
+  "ethanol_solubility_g_per_L": [
+   [
+    0,
+    300
+   ],
+   [
+    25,
+    360
+   ],
+   [
+    78,
+    800
+   ]
+  ],
+  "hexane_solubility_g_per_L": [
+   [
+    0,
+    0.5
+   ],
+   [
+    25,
+    1.5
+   ],
+   [
+    69,
+    12
+   ]
+  ],
+  "note": "ethanol and hexane curves are illustrative teaching values",
+  "verified": false
+ }
+}

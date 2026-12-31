@@ -1,0 +1,51 @@
+[
+  {
+    "id": "filtration",
+    "name": "Filtration",
+    "summary": "Separate sand from water with filter paper.",
+    "page": "modules/filtration.html",
+    "order": 1
+  },
+  {
+    "id": "decantation",
+    "name": "Decantation",
+    "summary": "Let solids settle, then pour off the clear liquid.",
+    "page": "modules/decantation.html",
+    "order": 2
+  },
+  {
+    "id": "evaporation",
+    "name": "Evaporation",
+    "summary": "Recover salt by driving off the water.",
+    "page": "modules/evaporation.html",
+    "order": 3
+  },
+  {
+    "id": "distillation",
+    "name": "Distillation",
+    "summary": "Separate liquids by their boiling points.",
+    "page": "modules/distillation.html",
+    "order": 4
+  },
+  {
+    "id": "crystallization",
+    "name": "Crystallization",
+    "summary": "Purify a solid as it crystallises from a cooling solution.",
+    "page": "modules/crystallization.html",
+    "order": 5
+  },
+  {
+    "id": "extraction",
+    "name": "Liquid-liquid extraction",
+    "summary": "Move a solute between two immiscible liquids.",
+    "page": "modules/extraction.html",
+    "order": 6
+  },
+  {
+    "id": "centrifugation",
+    "name": "Centrifugation",
+    "summary": "Spin suspended particles into a pellet.",
+    "page": "modules/centrifugation.html",
+    "order": 7
+  }
+]

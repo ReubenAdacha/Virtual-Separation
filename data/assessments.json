@@ -1,0 +1,275 @@
+{
+ "filtration": {
+  "distractors": [
+   "bunsen-burner",
+   "thermometer",
+   "tripod"
+  ],
+  "quiz": [
+   {
+    "q": "What decides whether filter paper keeps a particle?",
+    "options": [
+     "Its colour",
+     "Its size compared with the pore size",
+     "Its density"
+    ],
+    "answer": 1,
+    "why": "Particles larger than the pores are trapped; smaller ones can pass. Density and colour do not matter."
+   },
+   {
+    "q": "What is the liquid that passes through the paper called?",
+    "options": [
+     "Residue",
+     "Filtrate",
+     "Supernatant"
+    ],
+    "answer": 1,
+    "why": "The filtrate passes through; the solid left on the paper is the residue."
+   },
+   {
+    "q": "Why does very fine silt filter so slowly?",
+    "options": [
+     "The silt dissolves in the water",
+     "Fine particles pack into a dense cake that resists flow",
+     "The paper absorbs the silt"
+    ],
+    "answer": 1,
+    "why": "Finer particles pack more tightly, so the cake resists flow far more (Kozeny–Carman: resistance ∝ 1/d²)."
+   }
+  ]
+ },
+ "decantation": {
+  "distractors": [
+   "filter-funnel",
+   "bunsen-burner",
+   "thermometer"
+  ],
+  "quiz": [
+   {
+    "q": "According to Stokes' law, what makes a grain settle faster?",
+    "options": [
+     "A larger, denser grain in a thinner liquid",
+     "A smaller grain in a thicker liquid",
+     "Settling speed does not depend on size"
+    ],
+    "answer": 0,
+    "why": "Speed grows with the square of the diameter and the density difference, and falls with viscosity."
+   },
+   {
+    "q": "Why wait before decanting?",
+    "options": [
+     "So the sand dissolves",
+     "So the grains near the top settle and the liquid clears",
+     "So the liquid cools"
+    ],
+    "answer": 1,
+    "why": "The clear zone grows downward from the surface as grains settle; pouring early carries grains away."
+   },
+   {
+    "q": "Why stop pouring before reaching the sediment?",
+    "options": [
+     "The beaker would be empty",
+     "Pouring near the bed stirs it up and carries sand over",
+     "Sediment dissolves in the receiver"
+    ],
+    "answer": 1,
+    "why": "Fast flow near the bed lifts settled grains back into the stream."
+   }
+  ]
+ },
+ "evaporation": {
+  "distractors": [
+   "filter-funnel",
+   "glass-rod",
+   "ice-bath"
+  ],
+  "quiz": [
+   {
+    "q": "What happens to the salt when saltwater is heated until it boils dry?",
+    "options": [
+     "It evaporates with the water",
+     "It stays behind as crystals",
+     "It turns into a gas at 100 °C"
+    ],
+    "answer": 1,
+    "why": "Salt does not evaporate at these temperatures, so it stays in the dish."
+   },
+   {
+    "q": "Why does brine boil above 100 °C?",
+    "options": [
+     "Dissolved salt raises the boiling point",
+     "The burner is hotter than usual",
+     "The pressure is lower"
+    ],
+    "answer": 0,
+    "why": "Dissolved solute raises the boiling point of a solution."
+   },
+   {
+    "q": "Why turn the heat down near dryness?",
+    "options": [
+     "The last water boils off violently and the salt spits",
+     "Water cools quickly",
+     "The salt melts"
+    ],
+    "answer": 0,
+    "why": "With little water left, the dish heats rapidly and salt is thrown out."
+   }
+  ]
+ },
+ "distillation": {
+  "distractors": [
+   "filter-funnel",
+   "wire-gauze",
+   "bunsen-burner"
+  ],
+  "quiz": [
+   {
+    "q": "Why is the first distillate richer in ethanol?",
+    "options": [
+     "Ethanol is more volatile than water",
+     "Water evaporates faster",
+     "Ethanol is denser"
+    ],
+    "answer": 0,
+    "why": "Ethanol has the lower boiling point, so it is enriched in the vapour."
+   },
+   {
+    "q": "Where should cooling water enter a Liebig condenser?",
+    "options": [
+     "At the bottom, leaving at the top",
+     "At the top, leaving at the bottom",
+     "It makes no difference"
+    ],
+    "answer": 0,
+    "why": "Entering at the bottom keeps the jacket full so the whole inner tube is cooled."
+   },
+   {
+    "q": "Why can simple distillation not give pure ethanol from a dilute mixture?",
+    "options": [
+     "Ethanol and water form an azeotrope at about 96% ethanol",
+     "Ethanol breaks down when heated",
+     "The thermometer is inaccurate"
+    ],
+    "answer": 0,
+    "why": "At the azeotrope the vapour and liquid have the same composition, so no further enrichment is possible."
+   }
+  ]
+ },
+ "crystallization": {
+  "distractors": [
+   "bunsen-burner",
+   "condenser",
+   "centrifuge-tube"
+  ],
+  "quiz": [
+   {
+    "q": "What makes a good recrystallisation solvent?",
+    "options": [
+     "It dissolves the solid when hot but poorly when cold",
+     "It dissolves the solid equally at all temperatures",
+     "It does not dissolve the solid at all"
+    ],
+    "answer": 0,
+    "why": "A big change in solubility with temperature gives a high recovery."
+   },
+   {
+    "q": "Why cool the solution slowly?",
+    "options": [
+     "To get fewer, larger, purer crystals",
+     "To dissolve more solid",
+     "To keep the solution hot"
+    ],
+    "answer": 0,
+    "why": "Slow cooling keeps supersaturation low, so crystals grow instead of nucleating in great numbers."
+   },
+   {
+    "q": "Why filter while the solution is hot?",
+    "options": [
+     "To remove insoluble impurities before the product crystallises",
+     "To cool the solution",
+     "To add more solvent"
+    ],
+    "answer": 0,
+    "why": "Insoluble impurities stay on the paper while the dissolved product passes through."
+   }
+  ]
+ },
+ "extraction": {
+  "distractors": [
+   "filter-funnel",
+   "bunsen-burner",
+   "thermometer"
+  ],
+  "quiz": [
+   {
+    "q": "What decides which layer is on top in the funnel?",
+    "options": [
+     "Density",
+     "Colour",
+     "Volume"
+    ],
+    "answer": 0,
+    "why": "The denser liquid sits below. Dichloromethane sinks below water; ether floats above it."
+   },
+   {
+    "q": "Why must you vent the funnel after shaking?",
+    "options": [
+     "Vapour pressure builds up",
+     "To add air for colour",
+     "To cool the liquid"
+    ],
+    "answer": 0,
+    "why": "Volatile solvents raise the pressure, which can blow the stopper out."
+   },
+   {
+    "q": "Why use several small portions of solvent instead of one large one?",
+    "options": [
+     "More solute is recovered for the same total volume",
+     "It saves time",
+     "K changes with volume"
+    ],
+    "answer": 0,
+    "why": "Each fresh portion extracts a fraction of what is left, so the total recovered is higher."
+   }
+  ]
+ },
+ "centrifugation": {
+  "distractors": [
+   "hot-plate",
+   "filter-funnel",
+   "bunsen-burner"
+  ],
+  "quiz": [
+   {
+    "q": "What happens to RCF if you double the speed (same rotor)?",
+    "options": [
+     "It becomes four times larger",
+     "It doubles",
+     "It does not change"
+    ],
+    "answer": 0,
+    "why": "RCF = 1.118×10⁻⁵ × r × RPM², so it grows with the square of the speed."
+   },
+   {
+    "q": "Why must the tubes be balanced?",
+    "options": [
+     "An unbalanced rotor vibrates and can be dangerous",
+     "It makes the sample warmer",
+     "It speeds up the motor"
+    ],
+    "answer": 0,
+    "why": "The unbalanced mass pulls on the rotor at every turn; the force grows with speed squared."
+   },
+   {
+    "q": "Why does the lid stay locked until the rotor stops?",
+    "options": [
+     "To protect you from the spinning rotor",
+     "To keep the sample cool",
+     "To save power"
+    ],
+    "answer": 0,
+    "why": "The interlock stops anyone reaching in while the rotor is turning."
+   }
+  ]
+ }
+}
